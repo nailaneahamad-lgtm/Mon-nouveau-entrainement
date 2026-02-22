@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEUX CV</title>
+</head>
+<style>
+    body{
+        margin: 0px;
+        padding: 0px;
+        width: 100%;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 15px;
+        background-color: white;
+    }
+    header{
+        display: flex;
+        padding: 10px 40px;
+        justify-content: space-between;
+        background-color: whitesmoke;
+        width: 100%;
+        box-sizing: border-box;
+        position: fixed;
+    }
+    .header-logo{
+        display: flex;
+        align-items: center;
+    }
+    .header-logo h3{
+        color: red;
+        font-weight: bold;
+    }
+    .header-logo span{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    nav{
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    nav ul{
+        display: flex;
+        list-style: none;
+        font-weight: bold;
+        gap: 40px;
+    }
+    ul li a{
+        text-decoration: none;
+        color: black;
+    }
+    ul li a:hover{
+        color: red;
+    }
+    #Home{
+        padding: 150px 50px;
+        display: flex;
+        justify-content: center;
+        background-color: whitesmoke
+    }
+    #Home .content{
+        display: flex;
+        justify-content: space-between;
+        gap: 100px;
+    }
+    .content-right img{
+        width: 500px;
+        height: 500px;
+    }
+    .btn{
+        color: white;
+        border-radius: 5px;
+        background-color: red;
+        border: 1px transparent;
+        padding: 10px 20px;
+        font-weight: bold;
+    }
+    .btm{
+        color: red;
+        background-color: white;
+        border-radius: 5px;
+        border: 1px solid red;
+        padding: 10px 20px;
+        font-weight: bold;
+    }
+    #Services{
+        padding: 50px;
+    }
+    #Home h2{
+        text-align: justify;
+        padding: 0px 250px 0px 0px;
+        font-size: 40px;
+    }
+    #Services h2{
+        display: flex;
+        justify-content: center;
+        font-size: 40px;
+        padding: 0px 300px;
+        text-align: center;
+    }
+    #Services .content{
+        display: flex;
+        justify-content: space-between;
+        gap: 30px;
+    }
+    .content-in{
+        border-color: red;
+    }
+    .content-in h4{
+        color: red;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .content-in h3{
+        padding-top: 100px;
+    }
+    #About{
+        padding: 50px;
+    }
+    #About h2{
+        display: flex;
+        justify-content: center;
+        font-size: 40px;
+        padding: 0px 300px;
+        text-align: center;
+    }
+    #About .content{
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+    .content-left img{
+        width: 550px;
+    }
+    #Team{
+        padding: 50px;
+        background-color: antiquewhite;
+    }
+    #Team h2{
+        display: flex;
+        justify-content: center;
+        font-size: 40px;
+        padding: 0px 300px;
+        text-align: center;
+    }
+    .team-img{
+        display: flex;
+        justify-content: space-between;
+    }
+    .team-img img{
+        width: 200px;
+        height: 200px;
+        box-shadow: 0 1px 1px red;
+        border-radius: 2px;
+    }
+    #Contact{
+        padding: 50px;
+    }
+    #Contact .content{
+        display: flex;
+        justify-content: space-between;
+    }
+    .content-contact p{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 13px;
+    }
+    .content-contact span{
+        display: flex;
+        flex-direction: column;
+        line-height: 1.5em;
+    }
+    .content-contact-submit a{
+        border-radius: 5px;
+        background-color: red;
+        color: white;
+        text-decoration: none;
+        padding: 10px 200px;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 12px;
+    }
+    .content-contact-submit{
+        margin-top: 30px;
+    }
+    input{
+        width: 450px;
+        padding: 5px 0 5px 5px;
+    }
+    .content-footer{
+        display: flex;
+        justify-content: space-between;
+        background-color: whitesmoke;
+        padding: 40px 50px;
+    }
+    .content-footer-in-left h3{
+        color: red;
+        font-weight: bold;
+    }
+    .content-footer-in-left{
+        display: flex;
+        align-items: center;
+    }
+    .content-footer-in-left span{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .built{
+        font-size: 12px;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+</style>
+<body>
+    <header>
+        <div class="header-logo">
+            <h3>H</h3>
+            <span>ELLO</span>
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#Home">Home</a>
+                </li>
+                <li>
+                    <a href="#Services">Services</a>
+                </li>
+                <li>
+                    <a href="#About">About</a>
+                </li>
+                <li>
+                    <a href="#Team">Team</a>
+                </li>
+                <li>
+                    <a href="#Pricing">Pricing</a>
+                </li>
+                <li>
+                    <a href="#Blog">Blog</a>
+                </li>
+                <li>
+                    <a href="#Contact">Contact</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <section id="Home">
+        <div class="content">
+            <div class="content-left">
+                <h2>A Digital Agency Specialized in AI and web 3.0</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam sequi harum vero, ab libero illo quidem. Animi deserunt sunt possimus alias earum officiis debitis, doloribus corporis molestiae, ad a nobis?
+                </p>
+                <button class="btn">
+                    Explore Now
+                </button>
+                <button class="btm">
+                    Free Trial
+                </button>
+            </div>
+            <div class="content-right">
+                <img src="nabo.3.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <section id="Services">
+        <h2>We are giving you perfect solutions with our profecient services.</h2>
+        <div class="content">
+            <fieldset class="content-in">
+                <h3>Machine Vision</h3>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, debitis? Cumque, itaque eveniet totam dolorum blanditiis earum repellendus, provident iste veritatis, perspiciatis dolorem odio fuga debitis quos quibusdam accusamus! Molestiae.
+                </p>
+                <h4>Learn More</h4>
+            </fieldset>
+            <fieldset class="content-in">
+                <h3>AI Analysis</h3>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat deleniti numquam, quam iusto exercitationem quasi error ratione quis provident, ab ipsum sit nesciunt perspiciatis. Laborum voluptatibus veritatis ducimus tenetur! Quibusdam.
+                </p>
+                <h4>Learn More</h4>
+            </fieldset>
+            <fieldset class="content-in">
+                <h3>Robotic Process</h3>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt ullam facilis consequuntur, tempore eveniet maxime nihil dignissimos ratione quae placeat perspiciatis, nulla corrupti! Reiciendis autem consectetur, iure atque maxime omnis?
+                </p>
+                <h4>Learn More</h4>
+            </fieldset>
+        </div>
+    </section>
+    <section id="About">
+        <h2>Our design approach is very organized to ensure satisfaction for our esteemed clients.</h2>
+        <div class="content">
+            <div class="content-left">
+                <img src="nabo.1.jpg" alt="">
+            </div>
+            <div class="content-right">
+                <ol type="1">
+                    <li>
+                        <h3>Planning</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Est rem fuga possimus eveniet magnam! Quisquam tenetur aliquid numquam eum aut. Impedit amet provident at libero officiis reiciendis voluptates optio ipsam.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Launch</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus animi, saepe adipisci dolorum facilis labore consequuntur recusandae quaerat, exercitationem eligendi hic. Pariatur doloribus architecto blanditiis sequi mollitia facilis nisi est.
+                        </p>
+                    </li>
+                    <li>
+                        <h3>Finalize Product</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam magni voluptates voluptas ea, autem sequi? Hic totam molestias illo ratione laborum nisi, iure quia, repellendus ut tempora tempore accusamus natus.
+                        </p>
+                    </li>
+                </ol>
+            </div>
+        </div>
+    </section>
+    <section id="Team">
+        <h2>
+            We are a group of innovative, experienced, and profecient teams.
+        </h2>
+        <div class="team-img">
+            <img src="nabo.5.jpg" alt="">
+            <img src="nabo.6.jpg" alt="">
+            <img src="nabo.5.jpg" alt="">
+            <img src="nabo.6.jpg" alt="">
+        </div>
+    </section>
+    <section id="Contact">
+        <div class="content">
+            <div class="content-contact">
+                <h3>Get in Touch</h3>
+                <p>8014 Edith Blvd NE, Gueule Tapée, Dakar, Sénégal</p>
+                <div class="number">
+                    (221) 78-145-76-30
+                </div>
+                <div class="demo">
+                    demo@yourdomain.com
+                </div>
+            </div>
+            <div class="content-contact">
+                <h3>Services</h3>
+                <span>AI Solutions</span>
+                <span>Digital Marketing</span>
+                <span>App Developpement</span>
+                <span>SEO Consultancy</span>
+                <span>Web Design</span>
+            </div>
+            <div class="content-contact">
+                <h3>Company</h3>
+                <span>About</span>
+                <span>Contact</span>
+                <span>Advertise</span>
+                <span>Terms of Services</span>
+                <span>Privacy Policy</span>
+            </div>
+            <div class="content-contact">
+                <h3>Our Newsletter</h3>
+                <p>
+                    Subscribe to our newsletterto get our news & discouts delivered to you.
+                </p>
+                <div class="content-contact-input">
+                    <input type="Email" placeholder="Email Adress">
+                </div>
+                <div class="content-contact-submit">
+                    <a href="">Subscribe</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="content-footer">
+            <div class="content-footer-in-left">
+                <h3>H</h3>
+                <span>ELLO</span>
+            </div>
+            <div class="content-footer-in">
+                <h5>2023. All Rights Recerved.</h5>
+                <div class="built">
+                    Built by BooststrapBrain with
+                </div>
+            </div>
+            <div class="content-footer-in">
+                <h3>SOCIAL</h3>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
